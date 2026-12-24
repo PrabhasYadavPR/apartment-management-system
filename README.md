@@ -93,7 +93,8 @@ Double-booking is prevented simultaneously at two architectural layers:
 
 ### Step 1: Clone or Open Project
 ```bash
-cd C:\Users\Thanushree\.gemini\antigravity\scratch\apartment-management-system
+git clone https://github.com/PrabhasYadavPR/apartment-management-system.git
+cd apartment-management-system
 ```
 
 ### Step 2: Database Initialization (Automated)
